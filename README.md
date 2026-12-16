@@ -14,7 +14,3 @@
 ### 技术笔记
 
 我在[个人博客](https://blog.xn--7br062ccfl55p.top/)整理 C 语言与控制算法的学习笔记，也记录板级调试中的故障分析与验证过程。
-
-<p align="center">
-  <img src="./assets/signs.png" width="728" alt="13 位猫耳少女举牌拼出 Xuanzheng0901">
-</p>
