@@ -1,6 +1,6 @@
 ![Xuanzheng0901 · 像素画中的山湖落日与猫](./assets/horizon.png)
 
-<img align="right" width="31%" src="./assets/kaf-tricolor.png" alt="花譜（KAF）·《組曲》像素同人插画">
+<img align="right" width="31%" src="./assets/kaf-q2.png" alt="花譜（KAF）·《不可解弐Q2》像素同人插画">
 
 主要从业方向: **嵌入式软件开发**
 - 数字电源控制
